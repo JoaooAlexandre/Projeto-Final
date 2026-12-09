@@ -23,3 +23,26 @@ nav a:hover {
     color: #9b9b9b;
     transition: color 0.3s;
 }
+.bem-vindo{
+    display: flex;
+    color:#ffffff;
+    font-size: 3rem;
+    justify-self: center;
+}
+.mob{
+    justify-self: center;
+}
+
+.mob img {
+    border-radius: 35px;
+    max-width: 750px;
+}
+.jojo{
+    justify-self: center;
+}
+.jojo img{
+    border-radius: 45px;
+    width: 140%;
+    height: 450px;
+    object-fit: fill;
+}
