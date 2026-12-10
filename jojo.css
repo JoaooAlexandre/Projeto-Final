@@ -37,21 +37,65 @@ nav a:hover {
 }
 .dio{
     justify-self: right;
-    color: rgb(196, 224, 116);
-    font-size: 2em;
+}
+.brando{
+    color: rgb(233, 190, 0);
+    font-size: 4em;
+    text-align: center;
 }
 .dio img{
     border-radius: 15px;
     max-width: 750px;
-    width: 100%;
-    height: 450px;
+    width: 550px;
+    height: 550px;
     object-fit: fill;
 }
 .diodesc{
-    color: white;
+    color: rgb(255, 255, 255);
+    font-size: 27px;
     text-align: right;
-    
+    text-align: center;
     display: grid;
     grid-template-columns: repeat(3, 1fr); /* 3 colunas de tamanho igual */
     gap: 16px;
+}
+.johnny{
+    color:#74d0f5;
+    text-align: center;
+    font-size: 4rem;
+}
+.jon-img{
+    justify-self: right;
+}
+.jon-img img{
+    border-radius: 15px;
+    width: 550px;
+    height: 550px;
+    object-fit: fill;
+}
+.desc{
+    color: #db8af0;
+    font-size: 27px;
+    text-align: right;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 colunas de tamanho igual */
+    gap: 16px;
+}
+.zeppeli{
+    color:#a5f577;
+    text-align: center;
+    font-size: 4rem;
+}
+.gyro{
+    justify-self: right;
+}
+.gyro img{
+    border-radius: 15px;
+    width: 550px;
+    height: 550px;
+    object-fit: fill;
+}
+.giro-desc{
+    color:#a5f577;
 }
