@@ -32,7 +32,12 @@ nav a:hover {
 .mob{
     justify-self: center;
 }
-
+.descricao{
+    font-size: 27px;
+}
+.descc{
+    font-size: 27px;
+}
 .mob img {
     border-radius: 35px;
     max-width: 750px;
